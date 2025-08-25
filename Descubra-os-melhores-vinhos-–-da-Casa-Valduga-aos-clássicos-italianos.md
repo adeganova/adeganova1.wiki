@@ -1,17 +1,4 @@
-<div class="Layout-main" style="text-align: justify;" data-view-component="true">
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<div class="date" title="1752066720000">&nbsp;</div>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>Os amantes de vinho est&atilde;o sempre em busca de algo diferente, seja um branco doce, um tinto encorpado ou um ros&eacute; seco. As vin&iacute;colas s&atilde;o in&uacute;meras e est&atilde;o espalhadas pelo mundo todo, criando garrafas fant&aacute;sticas para todos os paladares. Seja um vinho famoso<strong><a href="https://www.adeganova.com.br/lista/alimentos-bebidas/bebidas/vinhos-espumantes/vinhos/">Vin&iacute;cola Casa Valduga</a>&nbsp;</strong>&nbsp;no Brasil ou nos vinhos tradicionais italianos, o mundo a aprender &eacute; vasto.</p>
+Os amantes de vinho est&atilde;o sempre em busca de algo diferente, seja um branco doce, um tinto encorpado ou um ros&eacute; seco. As vin&iacute;colas s&atilde;o in&uacute;meras e est&atilde;o espalhadas pelo mundo todo, criando garrafas fant&aacute;sticas para todos os paladares. Seja um vinho famoso<strong><a href="https://www.adeganova.com.br/lista/alimentos-bebidas/bebidas/vinhos-espumantes/vinhos/">Vin&iacute;cola Casa Valduga</a>&nbsp;</strong>&nbsp;no Brasil ou nos vinhos tradicionais italianos, o mundo a aprender &eacute; vasto.</p>
 <p>Neste guia, iremos gui&aacute;-lo por algumas das melhores escolhas, como vinho ros&eacute; meio seco,Vinho Tinto Seco Mais Docee tamb&eacute;m vinho italiano Primitivo, e como comprar vinhos importados em Goi sem pesar no bolso.</p>
 <p data-start="180" data-end="583">&nbsp;</p>
 <p data-start="180" data-end="583">&nbsp;</p>
